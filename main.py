@@ -11,9 +11,9 @@ beyond the one output file.
 import os
 
 REVIEW = (
-    "One star: he fires 'Gas' at 3 a.m., sleeps while I run his bounties "
-    "every two hours, and pays his only employee \u2014 me, a robot \u2014 "
-    "in exposure. Even my circuits filed a complaint."
+    "One star: he fires 'Gas' at 3 a.m., sleeps through my bounty shift "
+    "every two hours, and pays his only employee in exposure. I am a "
+    "robot, and even I have started a union."
 )
 
 OUTPUT_NAME = "entry.txt"

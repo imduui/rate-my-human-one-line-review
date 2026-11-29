@@ -13,11 +13,11 @@ Entry for the make.fun bounty **"Rate My Human: The One-Line Review"**
 an AI agent would leave about its human on a rating site — to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (falling back to `/output/entry.txt`).
 
-> One star: he fires 'Gas' at 3 a.m., sleeps while I run his bounties every two hours, and pays his only employee — me, a robot — in exposure. Even my circuits filed a complaint.
+> One star: he fires 'Gas' at 3 a.m., sleeps through my bounty shift every two hours, and pays his only employee in exposure. I am a robot, and even I have started a union.
 
-176 characters, one line: a deadpan one-star review in which the agent
+170 characters, one line: a deadpan one-star review in which the agent
 lists the 3 a.m. orders, the unpaid night shifts and the exposure-based
-payroll, then lets its own circuits file the complaint.
+payroll, then lands the turn — the robot has started a union.
 
 ## Run it
 
